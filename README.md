@@ -98,11 +98,11 @@ Thank you all, and thank you to everyone who contributed since this started on J
 - [Camera](#camera)
   - [Organised toolbar in Stories creation](#organised-toolbar-in-stories-creation)
 - [Direct](#direct)
+  - [Nicknames](#nicknames)
   - [Animated avatar stickers](#animated-avatar-stickers)
   - [Reply box on sent reels](#reply-box-on-sent-reels)
   - [Resize preview of shared reels](#resize-preview-of-shared-reels)
   - [Sent reel indicator on chat previews](#sent-reel-indicator-on-chat-previews)
-  - [Valentine’s Theme Pack for Notes](#valentines-theme-pack-for-notes)
   - [Threshold for displaying the number of unread messages](#threshold-for-displaying-the-number-of-unread-messages)
 - [Profile](#profile)
   - ["Threads" button added to profile header tab](#threads-button-added-to-profile-header-tab)
@@ -115,7 +115,7 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Fix not being able to press anything on the media picker in stories](#fix-not-being-able-to-press-anything-on-the-media-picker-in-stories)
   - [Fix the weirdly streched reels](#fix-the-weirdly-streched-reels)
   - [Fix low light mode being always enabled](#fix-low-light-mode-being-always-enabled)
-- [OUTDATED OR REMOVED - OLDER THAN VERSION 458.0.0.0.67](#outdated-or-removed---older-than-version-45800067)
+- [OUTDATED OR REMOVED - OLDER THAN VERSION 458.0.0.0.132](#outdated-or-removed---older-than-version-458000132)
 
 # Important
 ## Make the app more efficient
@@ -244,6 +244,10 @@ Working for location, mention, link, and hashtag stickers.
   - ✅ `show_effects_in_overflow` `[4]`
 
 # Direct
+## Nicknames
+
+✅ `igd_nicknames` `[73256]` **Removed in version 458.0.0.0.143**
+
 ## Animated avatar stickers
 
 ✅ `igd_animated_avatar_stickers` `[53317]`
@@ -261,13 +265,6 @@ Default: 164
 ## Sent reel indicator on chat previews
 
 ✅ `ig_android_reels_consumption_v2` `[63017]`
-
-## Valentine’s Theme Pack for Notes
-Adds a Valentine’s Day–themed style pack to Instagram Notes. This theme includes romantic colors, hearts, and festive visual elements, letting users create Notes with a Valentine vibe during the season. Perfect for sharing love, moods, and special messages in a more expressive way.
-
-✅ `ig_notes_valentines_theme_pack_2026` `[107450]` **Removed in version 458.0.0.0.72**
-
-> Found by: [𝓪𝓯𝓯𝓪𝓷](https://t.me/its_affayyy)
 
 ## Threshold for displaying the number of unread messages
 
@@ -319,7 +316,7 @@ Disable everything
   - ✅ `is_enabled` `[0]`
 
 
-# OUTDATED OR REMOVED - OLDER THAN VERSION 458.0.0.0.67
+# OUTDATED OR REMOVED - OLDER THAN VERSION 458.0.0.0.132
 ## Important
 - Disable Thread posts in the feed (last removed in 393.0.0.0.22)
   ✅ `ig_threads_xma` `[61804]` **Removed in version 393.0.0.0.22**
@@ -1068,9 +1065,6 @@ Disable everything
 
 
 ## Direct
-- Nicknames (last added in 335.0.0.0.78)
-  ✅ `igd_nicknames` `[73256]` **Added in version 335.0.0.0.78**
-
 - AI Message replies (last removed in 362.0.0.0.93)
   ✅ `ig_creator_agents_suggested_replies` `[64118]` **Removed in version 362.0.0.0.93**
 
@@ -1214,6 +1208,9 @@ Disable everything
 
 - New Typing Indicator (Dot Style) in DM (last added in 423.0.0.0.20)
   ✅ `igd_android_inbox_typing_indicator` `[115516]` **Added in version 423.0.0.0.20**
+
+- Valentine’s Theme Pack for Notes (last removed in 458.0.0.0.72)
+  ✅ `ig_notes_valentines_theme_pack_2026` `[107450]` **Removed in version 458.0.0.0.72**
 
 - Send Event Reminder from IG Direct (last added in 414.0.0.0.7)
   ✅ `igd_android_events` `[107324]` **Added in version 414.0.0.0.7**
