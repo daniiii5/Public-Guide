@@ -85,7 +85,6 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Quick share](#quick-share)
 - [Reels](#reels)
   - [Avatar comments](#avatar-comments)
-  - [Clear mode](#clear-mode)
   - [Download reels](#download-reels)
 - [Comments](#comments)
   - [Write comments anonymously](#write-comments-anonymously)
@@ -96,7 +95,8 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Add comments to stories](#add-comments-to-stories)
   - [Custom color stickers](#custom-color-stickers)
   - [Music sticker with avatar stickers](#music-sticker-with-avatar-stickers)
-  - [Self-Remove From Someone’s Close Friends List](#self-remove-from-someones-close-friends-list)
+  - [Instaflow Flags](#instaflow-flags)
+  - [Stories Archive Craft](#stories-archive-craft)
 - [Camera](#camera)
   - [Organised toolbar in Stories creation](#organised-toolbar-in-stories-creation)
 - [Direct](#direct)
@@ -116,7 +116,7 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Fix not being able to press anything on the media picker in stories](#fix-not-being-able-to-press-anything-on-the-media-picker-in-stories)
   - [Fix the weirdly streched reels](#fix-the-weirdly-streched-reels)
   - [Fix low light mode being always enabled](#fix-low-light-mode-being-always-enabled)
-- [OUTDATED OR REMOVED - OLDER THAN VERSION 459.0.0.0.35](#outdated-or-removed---older-than-version-45900035)
+- [OUTDATED OR REMOVED - OLDER THAN VERSION 459.0.0.0.54](#outdated-or-removed---older-than-version-45900054)
 
 # Important
 ## Make the app more efficient
@@ -203,11 +203,6 @@ Hold the share button to quickly share the post to a user.
 
 ✅ `ig_android_avatars_in_comments` `[62329]`
 
-## Clear mode
-Enable the option and set the value to 1.
-
-`ig_android_reels_gestures` = 1 `[72006]` **Removed in version 459.0.0.0.54**
-
 ## Download reels
 Press the share button and press Download.
 
@@ -243,12 +238,23 @@ Working for location, mention, link, and hashtag stickers.
 `ig_android_avatars_avatar_with_music_sticker` `[48850]`
   - ✅ `is_animated_stickers_enabled` `[4]`
 
-## Self-Remove From Someone’s Close Friends List
-This feature allows you to remove yourself from someone else’s Close Friends list. If someone has added you to their Close Friends and you no longer want to see their Close Friends stories, you can opt out on your own without notifying them. It gives users more privacy control and freedom over whose Close Friends content they want to view.
+## Instaflow Flags
 
-✅ `ig_stories_close_friends_self_remove` `[105130]` **Removed in version 459.0.0.0.54**
+✅ `ig_android_stories_archive_craft` `[104900]` **Added in version 409.0.0.0.57**
 
-> Found by: [𝓪𝓯𝓯𝓪𝓷](https://t.me/its_affayyy)
+`ig_stories_archive_bulk_delete` `[103057]` **Removed in version 459.0.0.0.60**
+  - ✅ `is_m2_enabled` `[2]` **Removed in version 459.0.0.0.60**
+
+> Found by: [InstaFlow - Catálogo](https://t.me/instaflowflags)
+
+## Stories Archive Craft
+Create highlights and delete stories from the archive. Option "delete all" removes all archived stories.
+
+✅ `ig_stories_archive_bulk_delete` `[103057]` **Removed in version 459.0.0.0.60**
+
+> ⚠️ The "delete all" option deletes all your stories from the archive.
+
+> Found by: [InstaFlow - Catálogo](https://t.me/instaflowflags)
 
 # Camera
 ## Organised toolbar in Stories creation
@@ -325,7 +331,7 @@ Disable everything
   - ✅ `is_enabled` `[0]`
 
 
-# OUTDATED OR REMOVED - OLDER THAN VERSION 459.0.0.0.35
+# OUTDATED OR REMOVED - OLDER THAN VERSION 459.0.0.0.54
 ## Important
 - Disable Thread posts in the feed (last removed in 393.0.0.0.22)
   ✅ `ig_threads_xma` `[61804]` **Removed in version 393.0.0.0.22**
@@ -658,6 +664,9 @@ Disable everything
 - Caption translations (last removed in 356.0.0.0.93)
   ✅ `ig_android_clips_viewer_caption_see_translation` `[43242]` **Removed in version 356.0.0.0.93**
 
+- Clear mode (last removed in 459.0.0.0.54)
+  `ig_android_reels_gestures` = 1 `[72006]` **Removed in version 459.0.0.0.54**
+
 - Clip hub (last removed in 385.0.0.0.32)
   ✅ `ig_camera_android_tp_media` `[61454]` **Removed in version 385.0.0.0.32**
 
@@ -962,6 +971,9 @@ Disable everything
 - Stop Auto-Advance on Expiring Stories (last added in 414.0.0.0.7)
   ✅ `ig_android_stories_auto_advance` `[107227]` **Added in version 414.0.0.0.7**
 
+- Self-Remove From Someone’s Close Friends List (last removed in 459.0.0.0.54)
+  ✅ `ig_stories_close_friends_self_remove` `[105130]` **Removed in version 459.0.0.0.54**
+
 - Super Like on Posts (last added in 415.0.0.0.43)
   ✅ `ig_android_aura_superlike` `[107371]` **Added in version 415.0.0.0.43**
 
@@ -979,15 +991,6 @@ Disable everything
 
 - Top Five Besties Sharing Option (last removed in 423.0.0.0.20)
   ✅ `ig_stories_top_five_besties` `[98728]` **Removed in version 423.0.0.0.20**
-
-- Instaflow Flags (last added in 409.0.0.0.57)
-  ✅ `ig_android_stories_archive_craft` `[104900]` **Added in version 409.0.0.0.57**
-
-  `ig_stories_archive_bulk_delete` `[103057]` **Added in version 408.0.0.0.1**
-    - ✅ `is_m2_enabled` `[2]` **Added in version 408.0.0.0.1**
-
-- Stories Archive Craft (last added in 408.0.0.0.1)
-  ✅ `ig_stories_archive_bulk_delete` `[103057]` **Added in version 408.0.0.0.1**
 
 - AI Photo Transitions (last added in 411.0.0.0.57)
   ✅ `ig_stories_ai_transitions` `[105390]` **Added in version 411.0.0.0.57**
