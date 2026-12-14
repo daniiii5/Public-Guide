@@ -116,7 +116,7 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Fix not being able to press anything on the media picker in stories](#fix-not-being-able-to-press-anything-on-the-media-picker-in-stories)
   - [Fix the weirdly streched reels](#fix-the-weirdly-streched-reels)
   - [Fix low light mode being always enabled](#fix-low-light-mode-being-always-enabled)
-- [OUTDATED OR REMOVED - OLDER THAN VERSION 459.0.0.0.54](#outdated-or-removed---older-than-version-45900054)
+- [OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.0](#outdated-or-removed---older-than-version-4600000)
 
 # Important
 ## Make the app more efficient
@@ -242,15 +242,15 @@ Working for location, mention, link, and hashtag stickers.
 
 ✅ `ig_android_stories_archive_craft` `[104900]` **Added in version 409.0.0.0.57**
 
-`ig_stories_archive_bulk_delete` `[103057]` **Removed in version 459.0.0.0.60**
-  - ✅ `is_m2_enabled` `[2]` **Removed in version 459.0.0.0.60**
+`ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
+  - ✅ `is_m2_enabled` `[2]` **Added in version 460.0.0.0.24**
 
 > Found by: [InstaFlow - Catálogo](https://t.me/instaflowflags)
 
 ## Stories Archive Craft
 Create highlights and delete stories from the archive. Option "delete all" removes all archived stories.
 
-✅ `ig_stories_archive_bulk_delete` `[103057]` **Removed in version 459.0.0.0.60**
+✅ `ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
 
 > ⚠️ The "delete all" option deletes all your stories from the archive.
 
@@ -331,7 +331,7 @@ Disable everything
   - ✅ `is_enabled` `[0]`
 
 
-# OUTDATED OR REMOVED - OLDER THAN VERSION 459.0.0.0.54
+# OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.0
 ## Important
 - Disable Thread posts in the feed (last removed in 393.0.0.0.22)
   ✅ `ig_threads_xma` `[61804]` **Removed in version 393.0.0.0.22**
