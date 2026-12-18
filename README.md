@@ -79,6 +79,7 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Timestamps](#timestamps)
   - [Enable threads icon in profile menu](#enable-threads-icon-in-profile-menu)
   - [Fix empty space below bottom navigation bar](#fix-empty-space-below-bottom-navigation-bar)
+  - [New login UI](#new-login-ui)
   - [Open links in external browser](#open-links-in-external-browser)
 - [Feed](#feed)
   - [New sharing shortcut](#new-sharing-shortcut)
@@ -95,11 +96,10 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Add comments to stories](#add-comments-to-stories)
   - [Custom color stickers](#custom-color-stickers)
   - [Music sticker with avatar stickers](#music-sticker-with-avatar-stickers)
-  - [Instaflow Flags](#instaflow-flags)
-  - [Stories Archive Craft](#stories-archive-craft)
 - [Camera](#camera)
   - [Organised toolbar in Stories creation](#organised-toolbar-in-stories-creation)
 - [Direct](#direct)
+  - [Nicknames](#nicknames)
   - [Animated avatar stickers](#animated-avatar-stickers)
   - [Reply box on sent reels](#reply-box-on-sent-reels)
   - [Resize preview of shared reels](#resize-preview-of-shared-reels)
@@ -116,7 +116,7 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Fix not being able to press anything on the media picker in stories](#fix-not-being-able-to-press-anything-on-the-media-picker-in-stories)
   - [Fix the weirdly streched reels](#fix-the-weirdly-streched-reels)
   - [Fix low light mode being always enabled](#fix-low-light-mode-being-always-enabled)
-- [OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.0](#outdated-or-removed---older-than-version-4600000)
+- [OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.42](#outdated-or-removed---older-than-version-46000042)
 
 # Important
 ## Make the app more efficient
@@ -182,6 +182,11 @@ Doesn't work anymore
 `ig_android_foldable_responsive_window_insets` `[56160]`
   - ✅ `is_mw_bottom_padding_enabled` `[1]`
 
+## New login UI
+
+`fx_ig_android_switcher_wave_2_3_fdid` `[50769]` **Removed in version 460.0.0.0.65**
+  - ✅ `bypass_triage_oe` `[1]` **Removed in version 333.0.0.0.9**
+
 ## Open links in external browser
 
 `ig_android_browser_lite` `[39443]`
@@ -238,24 +243,6 @@ Working for location, mention, link, and hashtag stickers.
 `ig_android_avatars_avatar_with_music_sticker` `[48850]`
   - ✅ `is_animated_stickers_enabled` `[4]`
 
-## Instaflow Flags
-
-✅ `ig_android_stories_archive_craft` `[104900]` **Added in version 409.0.0.0.57**
-
-`ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
-  - ✅ `is_m2_enabled` `[2]` **Added in version 460.0.0.0.24**
-
-> Found by: [InstaFlow - Catálogo](https://t.me/instaflowflags)
-
-## Stories Archive Craft
-Create highlights and delete stories from the archive. Option "delete all" removes all archived stories.
-
-✅ `ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
-
-> ⚠️ The "delete all" option deletes all your stories from the archive.
-
-> Found by: [InstaFlow - Catálogo](https://t.me/instaflowflags)
-
 # Camera
 ## Organised toolbar in Stories creation
 
@@ -263,6 +250,10 @@ Create highlights and delete stories from the archive. Option "delete all" remov
   - ✅ `show_effects_in_overflow` `[4]`
 
 # Direct
+## Nicknames
+
+✅ `igd_nicknames` `[73256]` **Added in version 460.0.0.0.55**
+
 ## Animated avatar stickers
 
 ✅ `igd_animated_avatar_stickers` `[53317]`
@@ -331,7 +322,7 @@ Disable everything
   - ✅ `is_enabled` `[0]`
 
 
-# OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.0
+# OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.42
 ## Important
 - Disable Thread posts in the feed (last removed in 393.0.0.0.22)
   ✅ `ig_threads_xma` `[61804]` **Removed in version 393.0.0.0.22**
@@ -522,10 +513,6 @@ Disable everything
 
 - New heart like animation (last added in 310.0.0.0.9)
   ✅ `ig_android_new_double_tap_heart_animation` `[66115]` **Added in version 310.0.0.0.9**
-
-- New login UI (last removed in 333.0.0.0.9)
-  `fx_ig_android_switcher_wave_2_3_fdid` `[50769]`
-    - ✅ `bypass_triage_oe` `[1]` **Removed in version 333.0.0.0.9**
 
 - Old settings UI (last removed in 342.0.0.0.0)
   `ig_fx_centralized_settings` `[40559]`
@@ -992,6 +979,15 @@ Disable everything
 - Top Five Besties Sharing Option (last removed in 423.0.0.0.20)
   ✅ `ig_stories_top_five_besties` `[98728]` **Removed in version 423.0.0.0.20**
 
+- Instaflow Flags (last added in 460.0.0.0.24)
+  ✅ `ig_android_stories_archive_craft` `[104900]` **Added in version 409.0.0.0.57**
+
+  `ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
+    - ✅ `is_m2_enabled` `[2]` **Added in version 460.0.0.0.24**
+
+- Stories Archive Craft (last added in 460.0.0.0.24)
+  ✅ `ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
+
 - AI Photo Transitions (last added in 411.0.0.0.57)
   ✅ `ig_stories_ai_transitions` `[105390]` **Added in version 411.0.0.0.57**
 
@@ -1071,9 +1067,6 @@ Disable everything
 
 
 ## Direct
-- Nicknames (last removed in 458.0.0.0.143)
-  ✅ `igd_nicknames` `[73256]` **Removed in version 458.0.0.0.143**
-
 - AI Message replies (last removed in 362.0.0.0.93)
   ✅ `ig_creator_agents_suggested_replies` `[64118]` **Removed in version 362.0.0.0.93**
 
