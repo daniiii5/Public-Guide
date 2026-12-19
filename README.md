@@ -99,7 +99,6 @@ Thank you all, and thank you to everyone who contributed since this started on J
 - [Camera](#camera)
   - [Organised toolbar in Stories creation](#organised-toolbar-in-stories-creation)
 - [Direct](#direct)
-  - [Nicknames](#nicknames)
   - [Animated avatar stickers](#animated-avatar-stickers)
   - [Reply box on sent reels](#reply-box-on-sent-reels)
   - [Resize preview of shared reels](#resize-preview-of-shared-reels)
@@ -116,7 +115,7 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Fix not being able to press anything on the media picker in stories](#fix-not-being-able-to-press-anything-on-the-media-picker-in-stories)
   - [Fix the weirdly streched reels](#fix-the-weirdly-streched-reels)
   - [Fix low light mode being always enabled](#fix-low-light-mode-being-always-enabled)
-- [OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.42](#outdated-or-removed---older-than-version-46000042)
+- [OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.55](#outdated-or-removed---older-than-version-46000055)
 
 # Important
 ## Make the app more efficient
@@ -250,10 +249,6 @@ Working for location, mention, link, and hashtag stickers.
   - ✅ `show_effects_in_overflow` `[4]`
 
 # Direct
-## Nicknames
-
-✅ `igd_nicknames` `[73256]` **Added in version 460.0.0.0.55**
-
 ## Animated avatar stickers
 
 ✅ `igd_animated_avatar_stickers` `[53317]`
@@ -322,7 +317,7 @@ Disable everything
   - ✅ `is_enabled` `[0]`
 
 
-# OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.42
+# OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.55
 ## Important
 - Disable Thread posts in the feed (last removed in 393.0.0.0.22)
   ✅ `ig_threads_xma` `[61804]` **Removed in version 393.0.0.0.22**
@@ -1067,6 +1062,9 @@ Disable everything
 
 
 ## Direct
+- Nicknames (last added in 460.0.0.0.55)
+  ✅ `igd_nicknames` `[73256]` **Added in version 460.0.0.0.55**
+
 - AI Message replies (last removed in 362.0.0.0.93)
   ✅ `ig_creator_agents_suggested_replies` `[64118]` **Removed in version 362.0.0.0.93**
 
