@@ -96,6 +96,7 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Add comments to stories](#add-comments-to-stories)
   - [Custom color stickers](#custom-color-stickers)
   - [Music sticker with avatar stickers](#music-sticker-with-avatar-stickers)
+  - [Instaflow Flags](#instaflow-flags)
 - [Camera](#camera)
   - [Organised toolbar in Stories creation](#organised-toolbar-in-stories-creation)
 - [Direct](#direct)
@@ -115,7 +116,7 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Fix not being able to press anything on the media picker in stories](#fix-not-being-able-to-press-anything-on-the-media-picker-in-stories)
   - [Fix the weirdly streched reels](#fix-the-weirdly-streched-reels)
   - [Fix low light mode being always enabled](#fix-low-light-mode-being-always-enabled)
-- [OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.55](#outdated-or-removed---older-than-version-46000055)
+- [OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.60](#outdated-or-removed---older-than-version-46000060)
 
 # Important
 ## Make the app more efficient
@@ -242,6 +243,15 @@ Working for location, mention, link, and hashtag stickers.
 `ig_android_avatars_avatar_with_music_sticker` `[48850]`
   - ✅ `is_animated_stickers_enabled` `[4]`
 
+## Instaflow Flags
+
+✅ `ig_android_stories_archive_craft` `[104900]` **Removed in version 461.0.0.0.16**
+
+`ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
+  - ✅ `is_m2_enabled` `[2]` **Added in version 460.0.0.0.24**
+
+> Found by: [InstaFlow - Catálogo](https://t.me/instaflowflags)
+
 # Camera
 ## Organised toolbar in Stories creation
 
@@ -317,7 +327,7 @@ Disable everything
   - ✅ `is_enabled` `[0]`
 
 
-# OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.55
+# OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.60
 ## Important
 - Disable Thread posts in the feed (last removed in 393.0.0.0.22)
   ✅ `ig_threads_xma` `[61804]` **Removed in version 393.0.0.0.22**
@@ -973,12 +983,6 @@ Disable everything
 
 - Top Five Besties Sharing Option (last removed in 423.0.0.0.20)
   ✅ `ig_stories_top_five_besties` `[98728]` **Removed in version 423.0.0.0.20**
-
-- Instaflow Flags (last added in 460.0.0.0.24)
-  ✅ `ig_android_stories_archive_craft` `[104900]` **Added in version 409.0.0.0.57**
-
-  `ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
-    - ✅ `is_m2_enabled` `[2]` **Added in version 460.0.0.0.24**
 
 - Stories Archive Craft (last added in 460.0.0.0.24)
   ✅ `ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
