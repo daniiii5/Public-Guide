@@ -79,7 +79,6 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Timestamps](#timestamps)
   - [Enable threads icon in profile menu](#enable-threads-icon-in-profile-menu)
   - [Fix empty space below bottom navigation bar](#fix-empty-space-below-bottom-navigation-bar)
-  - [New login UI](#new-login-ui)
   - [Open links in external browser](#open-links-in-external-browser)
 - [Feed](#feed)
   - [New sharing shortcut](#new-sharing-shortcut)
@@ -116,7 +115,7 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Fix not being able to press anything on the media picker in stories](#fix-not-being-able-to-press-anything-on-the-media-picker-in-stories)
   - [Fix the weirdly streched reels](#fix-the-weirdly-streched-reels)
   - [Fix low light mode being always enabled](#fix-low-light-mode-being-always-enabled)
-- [OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.60](#outdated-or-removed---older-than-version-46000060)
+- [OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.70](#outdated-or-removed---older-than-version-46000070)
 
 # Important
 ## Make the app more efficient
@@ -181,11 +180,6 @@ Doesn't work anymore
 
 `ig_android_foldable_responsive_window_insets` `[56160]`
   - ✅ `is_mw_bottom_padding_enabled` `[1]`
-
-## New login UI
-
-`fx_ig_android_switcher_wave_2_3_fdid` `[50769]` **Removed in version 460.0.0.0.65**
-  - ✅ `bypass_triage_oe` `[1]` **Removed in version 333.0.0.0.9**
 
 ## Open links in external browser
 
@@ -327,7 +321,7 @@ Disable everything
   - ✅ `is_enabled` `[0]`
 
 
-# OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.60
+# OUTDATED OR REMOVED - OLDER THAN VERSION 460.0.0.0.70
 ## Important
 - Disable Thread posts in the feed (last removed in 393.0.0.0.22)
   ✅ `ig_threads_xma` `[61804]` **Removed in version 393.0.0.0.22**
@@ -518,6 +512,10 @@ Disable everything
 
 - New heart like animation (last added in 310.0.0.0.9)
   ✅ `ig_android_new_double_tap_heart_animation` `[66115]` **Added in version 310.0.0.0.9**
+
+- New login UI (last removed in 460.0.0.0.65)
+  `fx_ig_android_switcher_wave_2_3_fdid` `[50769]` **Removed in version 460.0.0.0.65**
+    - ✅ `bypass_triage_oe` `[1]` **Removed in version 333.0.0.0.9**
 
 - Old settings UI (last removed in 342.0.0.0.0)
   `ig_fx_centralized_settings` `[40559]`
