@@ -95,7 +95,6 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [Add comments to stories](#add-comments-to-stories)
   - [Custom color stickers](#custom-color-stickers)
   - [Music sticker with avatar stickers](#music-sticker-with-avatar-stickers)
-  - [Instaflow Flags](#instaflow-flags)
 - [Camera](#camera)
   - [Organised toolbar in Stories creation](#organised-toolbar-in-stories-creation)
 - [Direct](#direct)
@@ -110,12 +109,13 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [External sharing](#external-sharing)
   - [Insights for all accounts](#insights-for-all-accounts)
   - [Remove suggested accounts](#remove-suggested-accounts)
+  - [Restore Share Profile Button](#restore-share-profile-button)
 - [Fixes](#fixes)
   - [Bring back the filters in Stories creation](#bring-back-the-filters-in-stories-creation)
   - [Fix not being able to press anything on the media picker in stories](#fix-not-being-able-to-press-anything-on-the-media-picker-in-stories)
   - [Fix the weirdly streched reels](#fix-the-weirdly-streched-reels)
   - [Fix low light mode being always enabled](#fix-low-light-mode-being-always-enabled)
-- [OUTDATED OR REMOVED - OLDER THAN VERSION 461.0.0.0.5](#outdated-or-removed---older-than-version-4610005)
+- [OUTDATED OR REMOVED - OLDER THAN VERSION 461.0.0.0.26](#outdated-or-removed---older-than-version-46100026)
 
 # Important
 ## Make the app more efficient
@@ -237,15 +237,6 @@ Working for location, mention, link, and hashtag stickers.
 `ig_android_avatars_avatar_with_music_sticker` `[48850]`
   - ✅ `is_animated_stickers_enabled` `[4]`
 
-## Instaflow Flags
-
-✅ `ig_android_stories_archive_craft` `[104900]` **Removed in version 461.0.0.0.16**
-
-`ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
-  - ✅ `is_m2_enabled` `[2]` **Added in version 460.0.0.0.24**
-
-> Found by: [InstaFlow - Catálogo](https://t.me/instaflowflags)
-
 # Camera
 ## Organised toolbar in Stories creation
 
@@ -301,6 +292,17 @@ Default: 164
 `ig_account_discovery_launcher` `[33903]`
   - ✅ `self_profile_chaining_enabled` `[2]`
 
+## Restore Share Profile Button
+Swap the discover people button with a share profile button and disable the discover people button.
+
+`ig4a_profile_header_discover_people_button_swap` `[117777]` **Removed in version 461.0.0.0.56**
+  - ❌ `is_enabled` `[0]` **Removed in version 461.0.0.0.56**
+  - ❌ `use_share_icon` `[1]` **Removed in version 461.0.0.0.56**
+
+> Found by: [𝙼𝙰𝙶𝙸𝚂𝚃𝚁𝙰𝚃𝙴 𝚅𝙺](https://t.me/vippium)
+
+![image](./thumbnails/20260817_160635_175.jpg)
+
 # Fixes
 ## Bring back the filters in Stories creation
 
@@ -321,7 +323,7 @@ Disable everything
   - ✅ `is_enabled` `[0]`
 
 
-# OUTDATED OR REMOVED - OLDER THAN VERSION 461.0.0.0.5
+# OUTDATED OR REMOVED - OLDER THAN VERSION 461.0.0.0.26
 ## Important
 - Disable Thread posts in the feed (last removed in 393.0.0.0.22)
   ✅ `ig_threads_xma` `[61804]` **Removed in version 393.0.0.0.22**
@@ -982,6 +984,12 @@ Disable everything
 - Top Five Besties Sharing Option (last removed in 423.0.0.0.20)
   ✅ `ig_stories_top_five_besties` `[98728]` **Removed in version 423.0.0.0.20**
 
+- Instaflow Flags (last removed in 461.0.0.0.16)
+  ✅ `ig_android_stories_archive_craft` `[104900]` **Removed in version 461.0.0.0.16**
+
+  `ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
+    - ✅ `is_m2_enabled` `[2]` **Added in version 460.0.0.0.24**
+
 - Stories Archive Craft (last added in 460.0.0.0.24)
   ✅ `ig_stories_archive_bulk_delete` `[103057]` **Added in version 460.0.0.0.24**
 
@@ -1334,11 +1342,6 @@ Disable everything
 - Show IGTV section (last removed in 357.0.0.0.68)
   `ig_panavision_v0` `[37418]` **Removed in version 357.0.0.0.68**
     - ✅ `consumption_merge_profile_video_tabs` `[53]` **Removed in version 332.0.0.0.24**
-
-- Restore Share Profile Button (last added in 425.0.0.0.17)
-  `ig4a_profile_header_discover_people_button_swap` `[117777]` **Added in version 425.0.0.0.17**
-    - ❌ `is_enabled` `[0]` **Added in version 425.0.0.0.17**
-    - ❌ `use_share_icon` `[1]` **Added in version 425.0.0.0.17**
 
 
 ## Livestreams
