@@ -109,13 +109,12 @@ Thank you all, and thank you to everyone who contributed since this started on J
   - [External sharing](#external-sharing)
   - [Insights for all accounts](#insights-for-all-accounts)
   - [Remove suggested accounts](#remove-suggested-accounts)
-  - [Restore Share Profile Button](#restore-share-profile-button)
 - [Fixes](#fixes)
   - [Bring back the filters in Stories creation](#bring-back-the-filters-in-stories-creation)
   - [Fix not being able to press anything on the media picker in stories](#fix-not-being-able-to-press-anything-on-the-media-picker-in-stories)
   - [Fix the weirdly streched reels](#fix-the-weirdly-streched-reels)
   - [Fix low light mode being always enabled](#fix-low-light-mode-being-always-enabled)
-- [OUTDATED OR REMOVED - OLDER THAN VERSION 461.0.0.0.43](#outdated-or-removed---older-than-version-46100043)
+- [OUTDATED OR REMOVED - OLDER THAN VERSION 461.0.0.0.56](#outdated-or-removed---older-than-version-46100056)
 
 # Important
 ## Make the app more efficient
@@ -292,17 +291,6 @@ Default: 164
 `ig_account_discovery_launcher` `[33903]`
   - ✅ `self_profile_chaining_enabled` `[2]`
 
-## Restore Share Profile Button
-Swap the discover people button with a share profile button and disable the discover people button.
-
-`ig4a_profile_header_discover_people_button_swap` `[117777]` **Removed in version 461.0.0.0.56**
-  - ❌ `is_enabled` `[0]` **Removed in version 461.0.0.0.56**
-  - ❌ `use_share_icon` `[1]` **Removed in version 461.0.0.0.56**
-
-> Found by: [𝙼𝙰𝙶𝙸𝚂𝚃𝚁𝙰𝚃𝙴 𝚅𝙺](https://t.me/vippium)
-
-![image](./thumbnails/20260817_160635_175.jpg)
-
 # Fixes
 ## Bring back the filters in Stories creation
 
@@ -323,7 +311,7 @@ Disable everything
   - ✅ `is_enabled` `[0]`
 
 
-# OUTDATED OR REMOVED - OLDER THAN VERSION 461.0.0.0.43
+# OUTDATED OR REMOVED - OLDER THAN VERSION 461.0.0.0.56
 ## Important
 - Disable Thread posts in the feed (last removed in 393.0.0.0.22)
   ✅ `ig_threads_xma` `[61804]` **Removed in version 393.0.0.0.22**
@@ -1342,6 +1330,11 @@ Disable everything
 - Show IGTV section (last removed in 357.0.0.0.68)
   `ig_panavision_v0` `[37418]` **Removed in version 357.0.0.0.68**
     - ✅ `consumption_merge_profile_video_tabs` `[53]` **Removed in version 332.0.0.0.24**
+
+- Restore Share Profile Button (last removed in 461.0.0.0.56)
+  `ig4a_profile_header_discover_people_button_swap` `[117777]` **Removed in version 461.0.0.0.56**
+    - ❌ `is_enabled` `[0]` **Removed in version 461.0.0.0.56**
+    - ❌ `use_share_icon` `[1]` **Removed in version 461.0.0.0.56**
 
 
 ## Livestreams
